@@ -2,7 +2,7 @@ const state = {
   activePage: 'chat',
   interactions: 0,
   messages: [
-    { role: 'assistant', text: '欢迎进入手机虚拟机 Demo。当前是浏览器本地原型，页面交互和环境信息来自浏览器；模型、权限与手机操控为原生接入占位。', time: nowTime() }
+    { role: 'assistant', text: '欢迎进入phone agent。当前是浏览器本地原型，页面交互和环境信息来自浏览器；模型、权限与手机操控为原生接入占位。', time: nowTime() }
   ],
   models: [
     {
