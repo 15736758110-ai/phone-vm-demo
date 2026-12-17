@@ -69,6 +69,10 @@ function switchPage(page) {
   state.activePage = page;
   document.querySelectorAll('.tab').forEach(btn => btn.classList.toggle('active', btn.dataset.target === page));
   document.querySelectorAll('.page').forEach(section => section.classList.toggle('active', section.dataset.page === page));
+  if (page === 'chat') {
+    const list = document.getElementById('chatList');
+    if (list) list.scrollTop = list.scrollHeight;
+  }
 }
 
 function bindChat() {
