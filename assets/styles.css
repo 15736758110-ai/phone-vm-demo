@@ -44,7 +44,7 @@ body { padding-bottom: 86px; }
 .message.assistant .bubble { background: var(--panel); border: 1px solid var(--line); border-bottom-left-radius: 6px; }
 .message time { color: var(--muted); font-size: 11px; }
 
-.composer { display: flex; gap: 10px; position: sticky; bottom: 0; padding: 10px 0; background: linear-gradient(to top, var(--bg) 70%, transparent); }
+.composer { display: flex; gap: 10px; position: sticky; bottom: 84px; padding: 10px 0; margin-top: auto; background: linear-gradient(to top, var(--bg) 70%, transparent); }
 .composer input { flex: 1; min-width: 0; border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 14px; padding: 13px 14px; font-size: 15px; }
 .composer button { border-radius: 14px; padding: 0 18px; font-size: 15px; background: var(--accent); color: #08121c; font-weight: 700; }
 
